@@ -18,7 +18,7 @@ I'm learning to build and train neural networks with **PyTorch** and **TensorFlo
 |---|---|---|
 | [Exam Killer](https://github.com/BogdanFomin-2612/exam-killer) | Turn any PDF into an interactive quiz with AI | Python · Streamlit · Gemini API |
 | [Monobank Analyzer](https://github.com/BogdanFomin-2612/python-project_-_bank-account-statement) | Bank statement parser with spending analytics | Python · NumPy · Matplotlib |
-| [NorthLoop](https://bogdanfomin-2612.github.io/NorthLoop/) | My personal website | HTML · CSS · JavaScript |
+| [Emotion Recognition CNN](https://github.com/BogdanFomin-2612/facial-emotion-recognition-cnn) | CNN that recognizes 7 emotions from face photos (FER-2013, 66% test accuracy) | Python · TensorFlow/Keras · scikit-learn · Matplotlib |
 
 ## 🛠️ Tech stack
 
