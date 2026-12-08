@@ -26,7 +26,7 @@ I'm learning to build and train neural networks with **PyTorch** and **TensorFlo
 
 **More SQL practice:** [Student Grades DB](https://github.com/BogdanFomin-2612/student-grades-db) · [45 SQL exercises](https://github.com/BogdanFomin-2612/sql-exercises) — joins, aggregation, views, transactions, triggers
 
-**Websites:** [Hair Salon Gdańsk](https://github.com/BogdanFomin-2612/HairSalonGdanskPage) · [Auto-Mechanic](https://github.com/BogdanFomin-2612/Auto-Mechanic_Demo) · [BlAr](https://github.com/BogdanFomin-2612/BlAr_Demo) · [AI Mood Palette](https://github.com/BogdanFomin-2612/AI-Mood-Palette) (colors from text with Gemini)
+**Websites:** [Hair Salon Gdańsk](https://github.com/BogdanFomin-2612/HairSalonGdanskPage) · [Auto-Mechanic](https://github.com/BogdanFomin-2612/Auto-Mechanic_Demo) · [BlAr](https://github.com/BogdanFomin-2612/BlAr_Demo) · [AI Mood Palette](https://github.com/BogdanFomin-2612/AI-Mood-Palette)
 
 ## 🛠️ Tech stack
 
