@@ -3,14 +3,13 @@
 **AI & Computer Science student** at WSB Merito Gdańsk — 3rd year, specialization *Artificial Intelligence*.
 I'm learning to build and train neural networks with **PyTorch** and **TensorFlow/Keras**, and I build practical things in Python: bots, automations and data tools.
 
-📍 Gdańsk, Poland  ·  🔎 **Open to AI/ML and Python internships** (Gdańsk on-site or remote)
+📍 Gdańsk, Poland  ·  🔎 **Open to AI/ML and Python internships** — from SQL data to trained models (Gdańsk on-site or remote)
 
 ---
 
 ## 🔭 What I'm working on now
 
 - 🧠 **Cats vs Dogs classifier** — CNN image classifier in PyTorch, trained on GPU *(in progress)*
-- 📚 **Keras with TensorFlow** — working through the deeplizard course, practising in Google Colab
 
 ## 🚀 Featured projects
 
@@ -19,6 +18,15 @@ I'm learning to build and train neural networks with **PyTorch** and **TensorFlo
 | [Exam Killer](https://github.com/BogdanFomin-2612/exam-killer) | Turn any PDF into an interactive quiz with AI | Python · Streamlit · Gemini API |
 | [Monobank Analyzer](https://github.com/BogdanFomin-2612/python-project_-_bank-account-statement) | Bank statement parser with spending analytics | Python · NumPy · Matplotlib |
 | [Emotion Recognition CNN](https://github.com/BogdanFomin-2612/facial-emotion-recognition-cnn) | CNN that recognizes 7 emotions from face photos (FER-2013, 66% test accuracy) | Python · TensorFlow/Keras · scikit-learn · Matplotlib · NumPy |
+| [Keras with TensorFlow](https://github.com/BogdanFomin-2612/keras-tensorflow-deeplizard-lessons) | Full deeplizard course: dense network, CNN, fine-tuning VGG16 and MobileNet | Python · TensorFlow/Keras · Google Colab |
+| [Research Data Analyzer](https://github.com/BogdanFomin-2612/research-data-analizer) | Loads weather data from CSV and calculates statistics, with automated tests on every push | Python · pandas · pytest · GitHub Actions |
+| [Hotel Booking DB](https://github.com/BogdanFomin-2612/hotel-booking-db) | Hotel database: 7 related tables, stay cost calculation, reporting view and user roles | PostgreSQL · SQL · PL/pgSQL |
+| [Car Rental](https://github.com/BogdanFomin-2612/WSB_Python_INLS5-SI_M.Madej) | Console app for car rentals that keeps cars and loans in a database | Python · SQLite |
+| [Classroom Hub](https://github.com/BogdanFomin-2612/programming_desktop_applications) | Desktop app for teachers: attendance, grades, GPA and code review | Electron · FastAPI · MongoDB |
+
+**More SQL practice:** [Student Grades DB](https://github.com/BogdanFomin-2612/student-grades-db) · [45 SQL exercises](https://github.com/BogdanFomin-2612/sql-exercises) — joins, aggregation, views, transactions, triggers
+
+**Websites:** [Hair Salon Gdańsk](https://github.com/BogdanFomin-2612/HairSalonGdanskPage) · [Auto-Mechanic](https://github.com/BogdanFomin-2612/Auto-Mechanic_Demo) · [BlAr](https://github.com/BogdanFomin-2612/BlAr_Demo) · [AI Mood Palette](https://github.com/BogdanFomin-2612/AI-Mood-Palette) (colors from text with Gemini)
 
 ## 🛠️ Tech stack
 
@@ -31,6 +39,12 @@ I'm learning to build and train neural networks with **PyTorch** and **TensorFlo
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![pgAdmin](https://img.shields.io/badge/pgAdmin-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Web & automation**
 
